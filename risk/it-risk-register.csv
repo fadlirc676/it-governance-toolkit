@@ -1,0 +1,9 @@
+id,risiko,kategori,penyebab,dampak,kemungkinan(1-5),dampak(1-5),skor,level,kontrol_saat_ini,rencana_mitigasi,pemilik,target,status
+R01,Ransomware mengenkripsi file server,Keamanan,Phishing / patch terlambat,Operasional berhenti & data hilang,3,5,15,Tinggi,Antivirus,EDR + backup immutable + pelatihan phishing triwulanan,IT Manager,Q1,Open
+R02,Kebocoran data pribadi pelanggan,Kepatuhan,Akses berlebih / akun bersama,Sanksi UU PDP & reputasi,3,5,15,Tinggi,Password,MFA wajib + review akses 3 bulanan + klasifikasi data,IT Manager,Q1,Open
+R03,Server tunggal tanpa redundansi rusak,Ketersediaan,Hardware umur > 5 tahun,Layanan mati > RTO,2,4,8,Sedang,Backup harian,Replikasi ke VM cloud + kontrak support hardware,Infra,Q2,Open
+R04,Internet kantor putus,Ketersediaan,ISP tunggal,Layanan cloud tidak bisa diakses,4,3,12,Sedang,-,ISP kedua / modem 4G failover,Infra,Q1,In Progress
+R05,Lisensi software kedaluwarsa / tidak sah,Kepatuhan,Tidak ada inventaris lisensi,Denda & gangguan kerja,2,3,6,Rendah,-,Inventaris lisensi di OpsDesk + reminder 60 hari,Helpdesk,Q2,Open
+R06,Ketergantungan pada satu orang TI (key person),SDM,Dokumentasi minim,Pemulihan lambat bila orang tersebut tidak ada,4,4,16,Tinggi,-,Runbook + password vault bersama + cross-training,IT Manager,Q1,In Progress
+R07,Sertifikat TLS / domain kedaluwarsa,Ketersediaan,Perpanjangan manual,Website tidak bisa diakses,2,4,8,Sedang,Kalender,Monitoring blackbox + auto-renew,Infra,Q1,Done
+R08,Akun karyawan keluar masih aktif,Keamanan,Tidak ada proses offboarding,Akses tidak sah,3,4,12,Sedang,-,Checklist offboarding terhubung ke HR,IT Manager,Q1,Open
